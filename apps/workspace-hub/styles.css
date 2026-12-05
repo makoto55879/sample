@@ -1,0 +1,225 @@
+:root {
+  --bg: #14110e;
+  --panel: rgba(36, 30, 24, 0.88);
+  --ink: #f3ebe1;
+  --muted: #b7a897;
+  --line: rgba(243, 235, 225, 0.14);
+  --accent: #e0a45a;
+  --accent-2: #7ec8c0;
+  --font: "IBM Plex Sans JP", "Hiragino Sans", sans-serif;
+  --display: "Fraunces", "Iowan Old Style", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+}
+
+body {
+  min-height: 100dvh;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(900px 500px at 0% 0%, rgba(224, 164, 90, 0.18), transparent 55%),
+    radial-gradient(700px 420px at 100% 10%, rgba(126, 200, 192, 0.12), transparent 50%),
+    linear-gradient(160deg, #1c1712, #14110e 60%);
+  pointer-events: none;
+}
+
+.app {
+  position: relative;
+  width: min(44rem, calc(100% - 1.5rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+}
+
+.top {
+  margin-bottom: 1.25rem;
+}
+
+.brand {
+  margin: 0 0 0.4rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0 0 0.35rem;
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 7vw, 2.6rem);
+  font-weight: 650;
+  line-height: 1.15;
+}
+
+.meta {
+  margin: 0 0 0.9rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--panel);
+  font-size: 0.85rem;
+}
+
+.file-nav,
+.reader {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel);
+}
+
+.file-nav h2,
+.reader h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+#fileList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#fileList li + li {
+  border-top: 1px solid var(--line);
+}
+
+#fileList button {
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 0.15rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+#fileList .path {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78rem;
+  margin-top: 0.2rem;
+  word-break: break-all;
+}
+
+.back {
+  border: 0;
+  background: transparent;
+  color: var(--accent-2);
+  font: inherit;
+  padding: 0;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+}
+
+.doc {
+  line-height: 1.65;
+  font-size: 0.98rem;
+}
+
+.doc h1,
+.doc h2,
+.doc h3 {
+  font-family: var(--display);
+  line-height: 1.25;
+}
+
+.doc h1 {
+  font-size: 1.45rem;
+}
+
+.doc h2 {
+  font-size: 1.2rem;
+  margin-top: 1.4rem;
+}
+
+.doc h3 {
+  font-size: 1.05rem;
+  margin-top: 1.1rem;
+}
+
+.doc p,
+.doc ul,
+.doc ol,
+.doc pre,
+.doc blockquote {
+  margin: 0.7rem 0;
+}
+
+.doc code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+.doc pre {
+  overflow: auto;
+  padding: 0.85rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.doc a {
+  color: var(--accent-2);
+}
+
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.doc th,
+.doc td {
+  border: 1px solid var(--line);
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.foot {
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.foot p {
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}

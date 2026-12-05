@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#14110e" />
+    <title>Workspace · sample</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans+JP:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+    <div id="app" class="app">
+      <header class="top">
+        <p class="brand">Git workspace</p>
+        <h1 id="workspaceTitle">sample</h1>
+        <p class="meta" id="metaLine">loading…</p>
+        <div class="row">
+          <a class="chip" id="linkRepo" href="#" target="_blank" rel="noopener">Repository</a>
+          <a class="chip" id="linkPr" href="#" target="_blank" rel="noopener">Pull request</a>
+        </div>
+      </header>
+
+      <nav class="file-nav" aria-label="Workspace files">
+        <h2>Files in this workspace</h2>
+        <ul id="fileList"></ul>
+      </nav>
+
+      <article class="reader" id="reader" hidden>
+        <button type="button" class="back" id="backBtn">← 一覧へ</button>
+        <h2 id="docTitle"></h2>
+        <div class="doc" id="docBody"></div>
+      </article>
+
+      <footer class="foot">
+        <p>
+          Cursor で開いている Git リポジトリと同じ内容を、スマホから読むためのハブです。
+          Raspberry Pi のホームフォルダ公開ではありません。
+        </p>
+      </footer>
+    </div>
+    <script src="./markdown.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-05T14:52:53.827Z",
+  "workspace": "makoto55879/sample",
+  "branch": "cursor/ai-ear-inception-390d",
+  "prUrl": "https://github.com/makoto55879/sample/pull/1",
+  "repoUrl": "https://github.com/makoto55879/sample",
+  "note": "This hub mirrors the Git workspace files (not a Pi home folder).",
+  "files": [
+    {
+      "path": "docs/ai-ear/ideation/gate-1-answers-round1.md",
+      "title": "Gate 1 — Round 1 回答（確定）",
+      "bytes": 1439
+    },
+    {
+      "path": "docs/ai-ear/ideation/gate-1-review-questions.md",
+      "title": "Gate 1 — 方針レビュー依頼（人間回答待ち）",
+      "bytes": 2192
+    },
+    {
+      "path": "docs/ai-ear/ideation/intent-draft.md",
+      "title": "Intent Capture 草案（Gate 1 — 未承認）",
+      "bytes": 3390
+    },
+    {
+      "path": "docs/ai-ear/ideation/scope-draft.md",
+      "title": "Scope Definition 草案（MVP）— Gate 1 未承認",
+      "bytes": 2932
+    },
+    {
+      "path": "docs/ai-ear/methodology.md",
+      "title": "AI Ear への AIDLC 適用方針",
+      "bytes": 2289
+    },
+    {
+      "path": "docs/ai-ear/prompts/inception-planning-loop.md",
+      "title": "プロンプト: AI Ear インセプション計画ループ",
+      "bytes": 4040
+    },
+    {
+      "path": "docs/ai-ear/README.md",
+      "title": "AI Ear（AIエージェントの耳）",
+      "bytes": 1465
+    },
+    {
+      "path": "docs/ai-ear/references/aidlc-sources.md",
+      "title": "AIDLC 参照ソース（調査メモ）",
+      "bytes": 2494
+    },
+    {
+      "path": "docs/ai-ear/remote-access/README.md",
+      "title": "スマホから同じワークスペースへ",
+      "bytes": 737
+    },
+    {
+      "path": "README.md",
+      "title": "README.md",
+      "bytes": 666
+    }
+  ]
+}

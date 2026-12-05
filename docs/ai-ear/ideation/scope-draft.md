@@ -47,9 +47,9 @@ Start session → continuous transcript timeline → select range → hotkey cop
 
 ## インセプション伴走インフラ（本PRで追加）
 
-- Pi 既存 Cloudflare Tunnel を拡張し、スマホから同じ Dev（`/home/damio01/Dev`）へ
-- 成果物: `infra/pi-remote-access/`（portal + filebrowser + 適用手順）
-- Cursor 画面そのものの公開は対象外（実機制約）
+- ワークスペースは **Git リポジトリ（この repo）**
+- スマホから同じ docs を読むハブ: `apps/workspace-hub/`
+- Pi ホーム／Dev のトンネル公開は対象外（前提を訂正）
 
 ## 後続候補（Intent backlog 仮）
 
@@ -58,7 +58,7 @@ Start session → continuous transcript timeline → select range → hotkey cop
 - P2: 物理ボタン / Stream Deck 連携
 - P2: チーム共有タイムライン
 - P3: オンデバイスSTT完全移行
-- P2: code-server（VS Code 風）を portal から選択可能に
+- P2: ワークスペースハブからのレビュー回答 UI
 
 ## 非目標の明確化
 

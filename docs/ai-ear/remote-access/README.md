@@ -1,27 +1,18 @@
-# AI Ear × スマホ同一環境アクセス
+# スマホから同じワークスペースへ
 
-インセプション中、Cursor（PC）で作業している内容を、スマホから同じ Dev ツリーで確認・軽編集できるようにする。
+前提の訂正: 作業の本体は **Git リポジトリ `makoto55879/sample`（Cursor のワークスペース）** です。  
+Raspberry Pi のホーム／Dev フォルダをトンネル公開する話とは別です。
 
-## 方針（実機調査に基づく）
+## 実装
 
-| 事実 | 意味 |
-| --- | --- |
-| Pi 上に Cursor 画面トンネル設定はない | IDE 画面そのものは公開しない |
-| `api.dammy-otoko.com` は FastAPI 専用で稼働中 | Dev UI は別ホスト名で拡張 |
-| Cloudflare Tunnel + `poc-api_default` が既にある | **既存トンネル拡張（案 A）が最短** |
+モバイルハブ: [`apps/workspace-hub/`](../../../apps/workspace-hub/)
 
-実装物はリポジトリの [`infra/pi-remote-access/`](../../../infra/pi-remote-access/)。
+- リポジトリ内の `docs/` などを `content/` に同期
+- スマホでファイル一覧 → Markdown 閲覧
+- PR / Repository へのリンク
 
-## スマホでの開き方（適用後）
+## アクセス
 
-1. `https://portal.dammy-otoko.com`（ハブ）
-2. 「Dev を開く」→ `https://dev.dammy-otoko.com`（filebrowser）
-3. 同じ Wi‑Fi なら `damio01@192.168.3.206` へ SSH（Termius 等）
-
-詳細手順: [`infra/pi-remote-access/scripts/apply-checklist.md`](../../../infra/pi-remote-access/scripts/apply-checklist.md)
-
-## AI Ear 本体との関係
-
-- これは **耳プロダクト本体ではなく**、インセプション／並列レビューを支えるアクセス面
-- Windows 向け AI Ear MVP（トレイ＋ホットキー）とは別 Unit 候補として Delivery Planning で扱う
-- Raspberry Pi は「常設 Dev + トンネル」側。耳の第一ターゲット OS は Round1 どおり Windows
+1. Cursor の Publish App で `apps/workspace-hub` を公開（推奨: private）
+2. スマホで公開 URL を開く
+3. docs を更新したら `node apps/workspace-hub/scripts/sync-content.mjs` → 再公開
