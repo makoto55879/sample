@@ -15,6 +15,7 @@ Construction には入らない。方針ゲートを人間が承認してから 
 | スコープ草案（MVP） | [ideation/scope-draft.md](./ideation/scope-draft.md) |
 | 方針レビュー質問 | [ideation/gate-1-review-questions.md](./ideation/gate-1-review-questions.md) |
 | Round 1 回答 | [ideation/gate-1-answers-round1.md](./ideation/gate-1-answers-round1.md) |
+| スマホ同一環境アクセス | [remote-access/README.md](./remote-access/README.md) |
 | 計画サイクル用プロンプト | [prompts/inception-planning-loop.md](./prompts/inception-planning-loop.md) |
 | 参照リンク | [references/aidlc-sources.md](./references/aidlc-sources.md) |
 

@@ -1,0 +1,174 @@
+:root {
+  --bg0: #101713;
+  --bg1: #18231c;
+  --ink: #e7efe6;
+  --muted: #9bb0a0;
+  --line: rgba(231, 239, 230, 0.14);
+  --accent: #3ecf8e;
+  --accent-ink: #062216;
+  --card: rgba(24, 35, 28, 0.82);
+  --radius: 18px;
+  --font-body: "IBM Plex Sans JP", "Hiragino Sans", sans-serif;
+  --font-display: "Newsreader", "Iowan Old Style", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg0);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+body {
+  min-height: 100dvh;
+}
+
+.atmosphere {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(62, 207, 142, 0.18), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(120, 160, 140, 0.12), transparent 50%),
+    linear-gradient(165deg, var(--bg1), var(--bg0) 55%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shell {
+  position: relative;
+  z-index: 1;
+  width: min(40rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.hero {
+  margin-bottom: 1.5rem;
+}
+
+.brand {
+  margin: 0 0 0.55rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.8rem, 6vw, 2.4rem);
+  line-height: 1.2;
+}
+
+.lede {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.actions {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.action {
+  display: grid;
+  gap: 0.2rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.action:active {
+  transform: scale(0.99);
+}
+
+.action.primary {
+  border-color: rgba(62, 207, 142, 0.45);
+  background: linear-gradient(145deg, rgba(62, 207, 142, 0.16), rgba(24, 35, 28, 0.9));
+}
+
+.action-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.action-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.action-sub {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.panel {
+  margin-top: 0.9rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.panel h2 {
+  margin: 0 0 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.mono {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+  word-break: break-all;
+}
+
+.hint {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+footer {
+  margin-top: 1.75rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+@media (min-width: 720px) {
+  .shell {
+    padding-top: 3rem;
+  }
+
+  .actions {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}

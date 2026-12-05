@@ -1,0 +1,21 @@
+# Overlay for Raspberry Pi: join the existing poc-api Cloudflare stack network.
+# Usage on Pi:
+#   docker compose -f docker-compose.dev-access.yml -f docker-compose.pi-network.yml up -d
+#
+# cloudflared (already on poc-api_default) will resolve:
+#   http://filebrowser:80
+#   http://portal:80
+
+services:
+  portal:
+    networks:
+      - poc_net
+
+  filebrowser:
+    networks:
+      - poc_net
+
+networks:
+  poc_net:
+    name: poc-api_default
+    external: true
